@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">OpenUU</string>
-    <string name="accessibility_service_label">OpenUU Remote Input Service</string>
-    <string name="accessibility_service_description">Active only while you explicitly enable "Allow Remote Control" on this device. Receives tap, swipe, back, and text input commands from authorized controllers. OpenUU never reads or uploads private screen content.</string>
-</resources>
